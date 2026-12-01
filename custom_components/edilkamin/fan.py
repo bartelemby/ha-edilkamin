@@ -45,7 +45,10 @@ class EdilkaminFan(CoordinatorEntity, FanEntity):
     """Representation of a stove fan."""
 
     _attr_supported_features = (
-        FanEntityFeature.SET_SPEED | FanEntityFeature.PRESET_MODE
+        FanEntityFeature.SET_SPEED
+        | FanEntityFeature.PRESET_MODE
+        | FanEntityFeature.TURN_ON
+        | FanEntityFeature.TURN_OFF
     )
     _attr_preset_modes = ["auto", "none"]
     _attr_speed_count = 5
